@@ -51,7 +51,7 @@ public class SimpleCalculator {
         System.out.println();
         System.out.println("Result: " + num1 + " " + operator + " " + num2 + " = " + result);
         System.out.println("==============================");
-
+        System.out.println("done");
         scanner.close();
     }
 }
